@@ -1,0 +1,8 @@
+# PiRock Timeline
+## Events
+* Sept 2020 - Fork the Smart Rock to work on a Raspberry Pi.  Set up breadboard with sensors and start logging data.  Initial set-up is using a Bosh BME280 pressure sensor and stubbing off turbidity and conductivity with an ADS1115 analog/digital converter.
+## Plan
+* Spend the rest of 2020 collecting sensors and parts, and working on code.
+* Add 'drive-by' data transfer using SSH.  Look at using a phone as a WiFi hotspot for collecting data.  Transfer may be triggered via a magnetic switch on the PiRock.
+* Early 2020 - put the PiRock into the Smart Rock housing and deploy for environmental testing.
+* Spring 2020 - deploy the PiRock to [Kurst](https://waterdata.usgs.gov/nwis/uv?site_no=03371600) for parallel testing with the existing stream gage.
