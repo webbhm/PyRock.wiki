@@ -3,6 +3,18 @@ These are the procedures for getting data from the PiRock to another computer (l
 
 The process involves starting up a mobile wifi hotspot, then waking the PiRock with the transfer switch set.
 
+There may be better (more automated) ways of doing this, but this works.
+
+The following are assumed:
+* You have a mobile laptop with Filezilla installed
+* There is a C:/PiRock directory
+* You can create a Wifi hotspot
+* The PiRock stores data at /home/pi/data
+* The PiRock is configured to connect to PiRock_Hotspot as its priority Wifi connection.
+
+## Download and install Filezilla.  This is a FTP application for moving files.
+* Open the application before starting the hotspot and waking the PiRock
+
 ## Data directory
 * Create a C:/PiRock directory on the laptop
 
@@ -25,4 +37,7 @@ The following instructions are for a Windows 10 system
 
 The "Data Transfer" magnet flips a magnetic switch which closes an electrical connection, setting pin 99? to HIGH.  This is a flag that indicates data transfer is to be initiated.
 
-The "Wake" magnet activates another magnetic switch that is wired as a 'start up' button for the Witty Pi board.  This will start the Raspberry Pi and the data transfer process will be initiated.
+The "Wake" magnet activates another magnetic switch that is wired as a 'start up' button for the Witty Pi board.  This will start the Raspberry Pi and connect the PiRock to the hotspot.
+
+## Working with Filezilla
+* Get the IP address of the PiRock.  If you click on the Hotspot icon, it should show the IP address of connected devices at the bottom of the window.
