@@ -28,6 +28,7 @@ Code is located at /home/pi/python
 * env.py - program variables
 * Environ.py - creates env.py
 * I2CUtil.py - utility to hide low level I2C communications
+* KeepAwake.py - loop to keep the Raspberry Pi awake while data transfer is in process
 * LogSensors.py - coordinates the reading and logging of all the sensors
 * LogUtil.py - utility to log error messages from the code files
 * Turbidity.py - converts the voltage to turbidity values
