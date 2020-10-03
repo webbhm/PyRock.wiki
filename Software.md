@@ -1,0 +1,33 @@
+# Software
+## Settings
+The goal is to have the minimal number of processes running.
+  
+Under Settings:
+* Set to boot from the CLI
+* Check auto login
+Under the Raspberry Pi configuration (Preferences/Rasapberry Pi Configuration/Interfaces), set the following
+* Enable SSH
+* Enable I2C
+* Everything else should be diasbles
+There are two main groups of code, the scripts that coordinate everything, and the Python code which handles the sensors.
+## Installs
+The following libraries need to be installed for the Python code.
+* Witty Pi
+* 
+## Scripts
+Scripts are located at /home/pi/scripts.  There are three scripts:
+* StartUp.sh - this script is called when the Raspberry boots
+* LogSensors.sh - invokes the Python code which reads the sensors and logs the data to the file
+* StartWifi.sh - called if the wifi switch pin is HIGH to start up the wifi service.  This is used for data transfer
+* StartSSH.sh - starts the SSH service used for data transfer (what FileZilla interacts with)
+## Python Code
+Code is located at /home/pi/python
+* ADS1115.py - handles the Analog to Data chip, used by the EC sensor and turbidity sensor.
+* CSV_Util.py - utility to hide csv file details
+* EC.py - electrical conductivity sensor, converts voltage to meaningful value
+* env.py - program variables
+* Environ.py - creates env.py
+* I2CUtil.py - utility to hide low level I2C communications
+* LogSensors.py - coordinates the reading and logging of all the sensors
+* LogUtil.py - utility to log error messages from the code files
+* Turbidity.py - converts the voltage to turbidity values
