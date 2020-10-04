@@ -4,7 +4,7 @@
 * Witty Pi is a timer that wakes up the Raspberry Pi every 20 minutes.
 * When started, the Raspberry checks if the Wifi pin is HIGH or LOW
 * If LOW (Default) the sensors are called and data logged
-* If HIGH, SSH and Wifi are enabled; once connected to the hotspot the Pi can be accesses and data downloaded
+* If HIGH, SSH and Wifi are enabled; once connected to the hotspot the Pi can be accessed and data downloaded
 * When actions are complete, the Raspberry Pi shuts down
 ## Settings
 The goal is to have the minimal number of processes running.
@@ -39,3 +39,5 @@ Code is located at /home/pi/python
 * LogSensors.py - coordinates the reading and logging of all the sensors
 * LogUtil.py - utility to log error messages from the code files
 * Turbidity.py - converts the voltage to turbidity values
+## Image
+Complete code (operating system and custom code) has been built into a single image file that can be installed on an SD and run without making any changes.
