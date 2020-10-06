@@ -4,6 +4,7 @@ PiRock is a fork of Oregon State University's [Smart Rock](http://www.open-sensi
 * temperature
 * electrical conductivity (water hardness)
 * turbidity
+
 Where the Smart Rock is built around an Arduino core, the PiRock is built around the Raspberry Pi.  Other than this change, the housing and sensors are the same.
 ## Reason for Change
 From work on several hydroponic projects ([MVP](https://https://github.com/futureag/blog/wiki)/[MarsFarm](https://marsfarm.io/)) and an [autonomous boat](https://github.com/cloudmesh-community/boat), I have come to prefer the Raspberry Pi environment over Arduino.  I like the ability to develop code on the same platform where it will be implemented, and using standard programming languages like Pyton instead of a proprietary language.  The Arduino does have some advantages such as native analog pin support, but most of these advantages can easily be worked around.
