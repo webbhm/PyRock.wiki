@@ -20,7 +20,9 @@ There are two main groups of code, the scripts that coordinate everything, and t
 ## Installs
 The following libraries need to be installed for the Python code.
 * Witty Pi
-* 
+* Pyton-Periphery: sudo pip2 install python-periphery
+* GetMac: sudo pip3 install getmac
+
 ## Scripts
 Scripts are located at /home/pi/scripts.  There are three scripts:
 * StartUp.sh - this script is called when the Raspberry boots
