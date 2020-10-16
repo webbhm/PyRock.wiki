@@ -22,10 +22,11 @@ The following libraries need to be installed for the Python code.
 * Witty Pi
 * Pyton-Periphery: sudo pip2 install python-periphery
 * GetMac: sudo pip3 install getmac
+* MS5803: sudo pip3 install ms5083py (or use MS5083_14BA.py)
 
 ## Scripts
 Scripts are located at /home/pi/scripts.  There are three scripts:
-* StartUp.sh - this script is called when the Raspberry boots
+* StartUp.sh - this script is called when the Raspberry boots.  The last line of this script shuts down the Raspberry Pi.  If you want to work on the software while the Witty Pi is connected, comment out this last line so the Raspberry remains running after started from the Witty Pi. The file can be edited by putting the SD card in a card reader and mounting it on another Raspberry via the USB port, then editing with a text editor.
 * LogSensors.sh - invokes the Python code which reads the sensors and logs the data to the file
 * StartWifi.sh - called if the wifi switch pin is HIGH to start up the wifi service.  This is used for data transfer
 * StartSSH.sh - starts the SSH service used for data transfer (what FileZilla interacts with)
