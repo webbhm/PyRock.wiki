@@ -5,6 +5,7 @@ Go to the [main page](https://github.com/webbhm/PiRock/wiki/PiRock---Main-Page) 
 
 * [Main Page](https://github.com/webbhm/PiRock/wiki/PiRock---Main-Page)
 * [Timeline](https://github.com/webbhm/PiRock/wiki/Timeline)
+* [Hardware](https://github.com/webbhm/PiRock/wiki/Hardware)
 * [Data Transfer](https://github.com/webbhm/PiRock/wiki/Data-Transfer)
 * [Data Model](https://github.com/webbhm/PiRock/wiki/Data-Modeling)
 * [Software](https://github.com/webbhm/PiRock/wiki/Software)
