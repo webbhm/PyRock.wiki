@@ -19,6 +19,9 @@ The following are turned off by a script at each boot
 
 * Turn off USB chip
 
+Can also try:
+iwconfig wlan0 txpower off
+
 echo '1-1' |sudo tee /sys/bus/usb/drivers/usb/unbind
 
 Turn ON USB chip
