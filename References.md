@@ -11,3 +11,4 @@ Thanks to the great people at Oregon State University and OPEnS Lab for designin
 * [Indiana Clean Lakes Program](https://clp.indiana.edu/)
 * [Lakes of Missuori Volunteer Program](https://www.lmvp.org/) Thanks to Tony for getting me started with all of this
 ## Hardware & Software
+* [Micropython](https://micropython.org/) and [pyboard](https://pybd.io/hw/pybd_sfxw.html)
