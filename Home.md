@@ -1,4 +1,4 @@
-## Welcome to the PiRock wiki!
+## Welcome to the PyRock wiki!
 This page is an index to the PyRock Wiki content
 
 Note the name change from PiRock to PyRock.  The architecture with the Raspberry Pi Zero did not work out, but we are keeping the Python code and switching over to a Micropython pyboard.
