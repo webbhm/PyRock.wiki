@@ -1,6 +1,6 @@
 # Software
 ## Workflow
-![Workflow](https://github.com/webbhm/PiRock/blob/master/Images/Workflow.jpg)
+![Workflow](https://github.com/webbhm/PyRock/blob/master/Images/Workflow.jpg)
 * Witty Pi is a timer that wakes up the Raspberry Pi every 20 minutes.
 * When started, the Raspberry checks if the Wifi pin is HIGH or LOW
 * If LOW (Default) the sensors are called and data logged
