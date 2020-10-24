@@ -5,7 +5,7 @@ Note the name change from PiRock to PyRock.  The architecture with the Raspberry
 
 Go to the [main page](https://github.com/webbhm/PyRock/wiki/PyRock---Main-Page) to get started.
 
-* [Main Page](https://github.com/webbhm/PyRock/wiki/PiRock---Main-Page)
+* [Main Page](https://github.com/webbhm/PyRock/wiki/PyRock---Main-Page)
 * [Timeline](https://github.com/webbhm/PyRock/wiki/Timeline)
 * [Hardware](https://github.com/webbhm/PyRock/wiki/Hardware)
 * [Data Transfer](https://github.com/webbhm/PyRock/wiki/Data-Transfer)
