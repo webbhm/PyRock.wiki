@@ -16,14 +16,4 @@ The other factor is the cost and complexity of the Smart Rock build.  Custom PCB
 * SD card reader
 * WiFi
 
-The Arduino has two big advantages:
-* It includes analog GPIO pins for easy integration of voltage sensors (electrical eonductivity meter and turbidity meter)
-* 'Sleep' mode is native; the ability to put the Arduino into a low power state that conserves battery power.  The Raspberry Pi is always on and will drain a battery in several hours, the Arduino can be put to sleep and only activated momentarily to take sensor readings, allowing a battery to last for months.  There are however easy hardware additions for the Raspberry Pi that solve both of these issues.
-## Raspberry Pi Hardware
-The core of the PiRock 'brains' is a Raspberry Pi Zero W.  The smallest version of the Raspberry Pi but with WiFi built in.
-
-Analog sensors are managed with an ADC (analog to digital converter), a [$7 circuit](https://www.amazon.com/s?k=Analog+digital+chip&ref=nb_sb_noss_2) that takes digital input and gives I2C output.  I2C is a standard protocol bus found on both the Arduino and Raspberry Pi.  This is used by both designs for communication with the pressure sensor.  With the PiRock, all sensor communications are now over the I2C.
-
-Sleep mode (and a real-time clock) are added via a [Witty Pi 3](https://www.robotshop.com/en/witty-pi-3-rtc-power-management-raspberry-pi-boards.html) board.  This card manages the power to the Raspberry Pi, shutting down and starting it up for sensor readings.
-
 The rest of the build, housing and sensors is basically the same.
