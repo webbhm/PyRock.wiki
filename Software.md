@@ -8,9 +8,15 @@ The pyboard first calls /sd/Boot.py, which has been modified to call Controller.
 ## Configuration
 Two customizations need to be made to the software for each deployment site.  All customization is done by opening the env.py file in a text editor and changing the following values:
 1) Find the latitude and longitude of your deployment site, either via a GPS while you are at the site, or clicking on a location in Google Maps.  Type the latitude and longitude into the appropriate locations in env.py.  When done, this portion of the text should look something like:
->'location':{'latitude': 39.15493, 'longitude': -86.47705}
+>'location':{
+    'latitude': 39.15493,
+    'longitude': -86.47705
+  }
 2) Modify the Wifi information for your network.  You need to connect the pyboard to your network for it to synchronize its real time clock.  When done it should look like:  
-> 'internet': {'network':'MyNetworkName', 'pwd':'KeepSecret'}
+> 'internet': {
+    'network':'MyNetworkName',
+    'pwd':'KeepSecret'
+  }
 3) 'id' should be populated when you connect to your network and the RTC is synchronized.  
 If you set up a hotspot on your PC according to the directions, you should not need to change the 'hotspot' information.
 ## Python Code
