@@ -1,46 +1,29 @@
 # Software
+All software is located on the SD card in the /sd/ directory.
 ## Workflow
-![Workflow](https://github.com/webbhm/PyRock/blob/master/Images/Workflow.jpg)
-* Witty Pi is a timer that wakes up the Raspberry Pi every 20 minutes.
-* When started, the Raspberry checks if the Wifi pin is HIGH or LOW
-* If LOW (Default) the sensors are called and data logged
-* If HIGH, SSH and Wifi are enabled; once connected to the hotspot the Pi can be accessed and data downloaded
-* When actions are complete, the Raspberry Pi shuts down
-## Settings
-The goal is to have the minimal number of processes running.
-  
-Under Settings:
-* Set to boot from the CLI
-* Check auto login
-Under the Raspberry Pi configuration (Preferences/Rasapberry Pi Configuration/Interfaces), set the following
-* Enable SSH
-* Enable I2C
-* Everything else should be diasbles
-There are two main groups of code, the scripts that coordinate everything, and the Python code which handles the sensors.
-## Installs
-The following libraries need to be installed for the Python code.
-* Witty Pi
-* Pyton-Periphery: sudo pip2 install python-periphery
-* GetMac: sudo pip3 install getmac
-* MS5803: sudo pip3 install ms5083py (or use MS5083_14BA.py)
+The pyboard first calls /sd/Boot.py, which has been modified to call Controller.py.  Controller determines the wake-up mode.
+* If woken by the RTC (real time clock) it is assumed it is from the schedule and is to log the sensors.
+* If from a pin/switch interrupt, this is a request download data via Wifi
 
-## Scripts
-Scripts are located at /home/pi/scripts.  There are three scripts:
-* StartUp.sh - this script is called when the Raspberry boots.  The last line of this script shuts down the Raspberry Pi.  If you want to work on the software while the Witty Pi is connected, comment out this last line so the Raspberry remains running after started from the Witty Pi. The file can be edited by putting the SD card in a card reader and mounting it on another Raspberry via the USB port, then editing with a text editor.
-* LogSensors.sh - invokes the Python code which reads the sensors and logs the data to the file
-* StartWifi.sh - called if the wifi switch pin is HIGH to start up the wifi service.  This is used for data transfer
-* StartSSH.sh - starts the SSH service used for data transfer (what FileZilla interacts with)
+## Configuration
+Two customizations need to be made to the software for each deployment site.  All customization is done by opening the env.py file in a text editor and changing the following values:
+1) Find the latitude and longitude of your deployment site, either via a GPS while you are at the site, or clicking on a location in Google Maps.  Type the latitude and longitude into the appropriate locations in env.py.  When done, this portion of the text should look something like:
+>'location':{'latitude': 39.15493, 'longitude': -86.47705}
+2) Modify the Wifi information for your network.  You need to connect the pyboard to your network for it to synchronize its real time clock.  When done it should look like:  
+> 'internet': {'network':'MyNetworkName', 'pwd':'KeepSecret'}
+3) 'id' should be populated when you connect to your network and the RTC is synchronized.  
+If you set up a hotspot on your PC according to the directions, you should not need to change the 'hotspot' information.
 ## Python Code
-Code is located at /home/pi/python
-* ADS1115.py - handles the Analog to Data chip, used by the EC sensor and turbidity sensor.
 * CSV_Util.py - utility to hide csv file details
-* EC.py - electrical conductivity sensor, converts voltage to meaningful value
+* EC.py - electrical conductivity sensor, converts analog voltage to meaningful value
 * env.py - program variables
-* Environ.py - creates env.py
+* Env.py - creates and updates env.py
 * I2CUtil.py - utility to hide low level I2C communications
-* KeepAwake.py - loop to keep the Raspberry Pi awake while data transfer is in process
 * LogSensors.py - coordinates the reading and logging of all the sensors
-* LogUtil.py - utility to log error messages from the code files
-* Turbidity.py - converts the voltage to turbidity values
-## Image
-Complete code (operating system and custom code) has been built into a single image file that can be installed on an SD and run without making any changes.
+* Pressure.py - manages the pressure and temperature readings via I2C
+* Turbidity.py - converts the analog voltage to turbidity values
+## Code management
+* Download the code from the [github site](https://github.com/webbhm/PyRock) onto your PC.  
+* Unzip the file.
+* Copy the contents of the /code/python/ directory to the root of the SD card
+* Stick the SD card in the pyboard and you are ready to go.  When making a USB connection from a PC to the pyboard, the SD card will show up as the /sd/ directory.
