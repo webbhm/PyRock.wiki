@@ -1,4 +1,20 @@
-# Hardware
+# Hardware: Electronics
+## [pyboard](https://store.micropython.org/product/PYBD-SF2-W4F2)
+
+The pyboard packages a controller, SD card reader, Wifi, Bluetooth and GPIO pins (analog and digital) into a single board which runs microPython 'on the metal' without an operating system.  The lack of an OS means that development and access must be indirect (like the Arduino), but with the advantage of needing significantly less power to run (the reason the Raspberry Pi did not work).
+
+The pyboard has two other advantages over the Raspberry Pi:
+* The GPIO pins can be configured for analog reading.  Eliminating the need for a separate DAC card.
+* There is a real-time-clock and built in sleep mode.  The Raspberry Pi required a separate WittyPi to manage this.
+
+## Sensors
+### Pressure & Temperature
+[MS580302](https://www.digikey.com/en/products/detail/te-connectivity-measurement-specialties/MS580301BA01-00/5277628) for pressures of 1 to 2 atmospheres (surface to 30 feet deep).
+### Turbidity
+[DF Frost](https://www.dfrobot.com/product-1394.html) - modified from a dishwasher sensor
+### Electrical Conductivity
+[Probe](https://www.dfrobot.com/product-1662.html)
+## Raspberry Pi - why it is no longer an option
 ## Raspberry Pi
 Raspberry Pi Zero W, the smallest Raspberry with Wifi built in.  While slower than others, it has minimal energy usage.
 ## Witty Pi
@@ -8,8 +24,5 @@ Normal schedule management depends on scheduling on/off cycles, not by specifyin
 
 A 2 cell LiPo battery is used.  Being over normal voltage, it is fed in through the HX2.54 plug where the Witty Pi has a voltage regulator.
 
-For development and basic testing, plug a micro-USB cord into a phone wall-wart and power via the USB port on the Witty Pi.  If for some reason you want to by-pass the Witty Pi, plug the USB directly into the Raspberry.  The Raspberry will run fine when it is disconnected from the Witty Pi.
-## Sensors
-### Pressure & Temperature
-### Turbidity
-### Electrical Conductivity
+### Cause for not using.
+The Raspberry Pi configuration was working flawlessly and the battery seemed to be doing well.  From the time the OS had booted up till the shutdown command was issues was about 5 seconds of processing.  The battery (1000mAh, 2 cell) was not fully charged at the start, but seemed to be doing well.  However after three days the voltage took a sudden drop.  The low voltage cut-off had not been set, so the battery drained below its re-charging voltage and was ruined.  Projecting the battery voltage drop, even if fully charged, and doubling the capacity (the Smart Rock uses a 1500mAh battery) it would not last more than a week or two.  This short battery life is the sole reason for giving up on the Raspberry Pi.
