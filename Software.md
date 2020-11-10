@@ -1,8 +1,8 @@
 # Software
 All software is located on the SD card in the /sd/ directory.
 ## Workflow
-The pyboard first calls /sd/Boot.py, which has been modified to call Controller.py.  Controller determines the wake-up mode.
-* If woken by the RTC (real time clock) it is assumed it is from the schedule and is to log the sensors.
+The pyboard first calls /sd/Main.py, which handles event routing.  Controller determines the wake-up mode.
+* If woken by the RTC (real time clock) it is assumed it is from the schedule and is to log the sensors and goes back to sleep.
 * If from a pin/switch interrupt, this is a request download data via Wifi
 
 ## Configuration
@@ -24,9 +24,8 @@ If you set up a hotspot on your PC according to the directions, you should not n
 * EC.py - electrical conductivity sensor, converts analog voltage to meaningful value
 * env.py - program variables
 * Env.py - creates and updates env.py
-* I2CUtil.py - utility to hide low level I2C communications
 * LogSensors.py - coordinates the reading and logging of all the sensors
-* Pressure.py - manages the pressure and temperature readings via I2C
+* BME280.py - manages the pressure and temperature readings via I2C
 * Turbidity.py - converts the analog voltage to turbidity values
 ## Code management
 * Download the code from the [github site](https://github.com/webbhm/PyRock) onto your PC.  
