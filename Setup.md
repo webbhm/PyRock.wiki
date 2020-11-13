@@ -45,7 +45,8 @@ Set the If you do not care which minutes of the hour a sample is collected
 ## Testing and Calibrating Sensors
 ## Begin Monitoring
 To start monitoring.
-1. Insert the SD card into the SD card slot under the USB connection (contacts facing up toward the USB connector).
-2. Plug in the main battery power.
+1. Unplug the pyboard from the USB connection
+2. Insert the SD card into the SD card slot under the USB connection (contacts facing up toward the USB connector).
+3. Plug in the main battery power.
 * The PyRock will start recording.
 * To make sure that things are working correctly, unplug the power, remove the SD card, and look at data file in the /data directory.  To save power, there is only a single Green LED flash when the pyboard starts and a sample is recorded.
