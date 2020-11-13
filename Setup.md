@@ -35,6 +35,7 @@ You need to set the RTC to the current time, and update some variables for prope
 
 There are two options for setting the timer.  It is assumed samples will be collected a repeating number of minutes (defaults to 20). Set the conf.py variables:
 > START_TIME = 00 # Defaults to the start of the hour
+
 > SAMPLE_MIN = 20 # Number of minutes between samplings 
 
 Set the If you do not care which minutes of the hour a sample is collected
@@ -43,8 +44,8 @@ Set the If you do not care which minutes of the hour a sample is collected
 3. At the REPL prompt (>>>), type 'init_later' (without the quotes) and press the 'Enter' key.  The system will wait till the START_TIME arrives before setting the timer.  You should then see the blue LED turn on.  You PyRock is now ready to configure and deploy.
 ## Testing and Calibrating Sensors
 ## Begin Monitoring
-8. To start monitoring.
-* Insert the SD card into the SD card slot under the USB connection (contacts facing up toward the USB connector).
-* Plug in the main battery power.
+To start monitoring.
+1. Insert the SD card into the SD card slot under the USB connection (contacts facing up toward the USB connector).
+2. Plug in the main battery power.
 * The PyRock will start recording.
 * To make sure that things are working correctly, unplug the power, remove the SD card, and look at data file in the /data directory.  To save power, there is only a single Green LED flash when the pyboard starts and a sample is recorded.
