@@ -2,6 +2,7 @@
 ## Events
 
 11/10/2020
+* Working on [prototype](https://github.com/webbhm/PyRock/wiki/Prototype) to work through code and performance issues
 * [Pyboard](https://store.micropython.org/product/PYBD-SF2-W4F2) is up and running with analog sensors and I2C (BME280 for testing)
 * Real time clock (RTC) has its own battery
 * Initialize RTC over internet (NTP)
