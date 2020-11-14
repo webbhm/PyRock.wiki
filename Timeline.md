@@ -1,6 +1,9 @@
 # PiRock Timeline
 ## Events
 
+11/14/2020
+* **Power testing goals have been way exceeded**.  We have passed 80,000 samples, pulling the batteries down by only 0.25V (and we are still running!).  This is beyond our 4 month goal of 10,000 samples.  At this rate we could deploy for over a year.  Sensor fouling and maintenance will be the limiting factor.
+
 11/10/2020
 * Working on [prototype](https://github.com/webbhm/PyRock/wiki/Prototype) to work through code and performance issues
 * [Pyboard](https://store.micropython.org/product/PYBD-SF2-W4F2) is up and running with analog sensors and I2C (BME280 for testing)
