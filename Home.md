@@ -17,3 +17,6 @@ Go to the [main page](https://github.com/webbhm/PyRock/wiki/PyRock---Main-Page) 
 * [Code](https://github.com/webbhm/PyRock)
 * [Issues](https://github.com/webbhm/PyRock/wiki/Issues)
 * [References](https://github.com/webbhm/PyRock/wiki/References)
+
+![Prototype](https://github.com/webbhm/PyRock/blob/master/Images/IMG_20201112_142452641.jpg)
+
