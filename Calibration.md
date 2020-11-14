@@ -1,4 +1,6 @@
 # Testing and Calibration
+
+# Testing
 The code you downloaded has been thoroughly tested and should have no issues.  It is however a good idea to test things to make sure that all wiring is correct and things are running correctly.  A test script has been provided that you can run, which will exercise all of the main functions.
 
 ## Getting into Test Mode
@@ -20,6 +22,6 @@ The goal here is to test the low level components, then work your way up the sta
 
 > Test.detail_test()
 
-## Calibration
+# Calibration
 Since the PyRock uses the same sensors as the SmartRock, refer to [their documentation](https://github.com/OPEnSLab-OSU/SmartRock/tree/master/Workshop%20Materials/Day%203) for general instructions.  The following are differences specific to the PyRock.
 
