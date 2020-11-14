@@ -1,7 +1,14 @@
 # Testing and Calibration
-The code you downloaded has been thoroughly tested and should have no issues.  It is however a good idea to test things to make sure that all wiring is correct and things are running correctly.  A test script has been provided that you can run, which will exercise all of the main functions.  Run this high level function, and if all is well, you are good to go.  If by chance you encounter problems, do some bottom up testing to see where the problem is located.
+The code you downloaded has been thoroughly tested and should have no issues.  It is however a good idea to test things to make sure that all wiring is correct and things are running correctly.  A test script has been provided that you can run, which will exercise all of the main functions.
+
+## Getting into Test Mode
+With the SD card in place, when you power up the pyboard you will automatically be put into the data logging cycle.  To break out of this you need to press the RST (Reset) button.  This will cause a soft reset which should start up wifi so you can make a WebREPL connection without having to plug the pyboard into your PC.  When finished testing, you can simply unplug the main power and plug it back in.  Powering up the system will always start the PyRock in data logging mode.
+
+
 
 ## Main Test
+Run this high level function, and if all is well, you are good to go.  If by chance you encounter problems, do some bottom up testing to see where the problem is located.
+
 From a REPL prompt, type the following:
 > import Test
 
