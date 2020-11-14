@@ -8,7 +8,7 @@ These instructions assume you are working on a Windows PC and will use [WebREPL]
 /sd
 ## Load files to the Pyboard
 1. Plug the pyboard into your computer with a USB cable.  You should see the pyboard mounted as a memory device.
-2. Copy the files in the /flash directory to the pyboard 
+2. Copy the files in the /flash directory to the pyboard.  You will be overwriting/replacing the boot.py and main.py files, as well as adding some new ones.
 ## Load files to the SD card.
 1. Stick the SD card into a card reader, and insert the card reader into a USB port.  IT will show up as a memory device.
 5. Copy the files from the /sd directory to the SD card
