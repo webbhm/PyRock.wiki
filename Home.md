@@ -7,6 +7,7 @@ Go to the [main page](https://github.com/webbhm/PyRock/wiki/PyRock---Main-Page) 
 
 * [Main Page](https://github.com/webbhm/PyRock/wiki/PyRock---Main-Page)
 * [Timeline](https://github.com/webbhm/PyRock/wiki/Timeline)
+* [Prototype](https://github.com/webbhm/PyRock/wiki/Prototype)
 * [Hardware](https://github.com/webbhm/PyRock/wiki/Hardware)
 * [Setup](https://github.com/webbhm/PyRock/wiki/Setup)
 * [Testing and Calibration](https://github.com/webbhm/PyRock/wiki/Calibration)
