@@ -6,6 +6,7 @@ From a REPL prompt, type the following:
 > import Test
 
 > Test.test()
+
 You should get a print out of of the results.  Look for any "ERROR" statements.
 
 ## Bottom Up Testing
