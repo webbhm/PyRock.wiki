@@ -23,7 +23,10 @@ The goal is to achieve at least three months of sampling without maintenance (at
 
 The field goal is to sample every 20 minutes, which calculates to 72 samples/day or about 2,232 samples/month.  So a test target of 10,000 samples should be a sufficient power test of about 3 or 4 months.
 
-For testing, sampling was conducted every 2 seconds or 43,200 samples/day (30 samples/min * 60 minutes/hr * 24 hours/day).  An  led was turned on to add to the power usage (which will likely be turned off in production).  A two day run dropped the voltage from 3.86V to 3.60V (0.26V drop).  While cold weather and other factors will affect battery life, clearly the goal has been met.
+For testing, sampling was conducted every 2 seconds or 43,200 samples/day (30 samples/min * 60 minutes/hr * 24 hours/day).  An led was turned on to add to the power usage (which will likely be turned off in production).  A two day run dropped the voltage from 3.86V to 3.60V (0.26V drop).  While cold weather and other factors will affect battery life, clearly the goal has been met.
+
+The initial test ended (11/14/2020) when the voltage was too low for the pyboard to continue running.  It ran for about 3 days, logging 479,258 records over 95,851 logging sessions (5 records per session).  At 72 sessions/day this is the equivalent of 1,331 days (over 3 years!).  Further tests need to be run with lower frequency to see if these numbers hold up over longer time periods, but this is promising.
+
 ## Phase 2
 The goal is to test the actual sensors and work out options.  This will likely be dependent on the next SmartRock release when new sensors have been finalized.
 
