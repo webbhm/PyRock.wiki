@@ -11,7 +11,8 @@ These instructions assume you are working on a Windows PC and will use [WebREPL]
 2. Copy the files in the /flash directory to the pyboard.  You will be overwriting/replacing the boot.py and main.py files, as well as adding some new ones.
 ## Load files to the SD card.
 1. Stick the SD card into a card reader, and insert the card reader into a USB port.  It will show up as a memory device.
-5. Copy the files from the /sd directory to the SD card
+2. Copy the files from the /sd directory to the SD card
+3. Create a "data" directory on the SD card (data logging will create a file here).
 ## Configure variables for Wifi and sampling location
 1. On the pyboard, open the file conf.py with a text editor (Notepad). You need to provide network access (name and password) so the RTC can connect to a time host.  If you don't want this information available to others at a later time, delete this information before deploying the SmartRock to the field.
 * Set SSID to your network name, replace 'MyRouterName' with the name of your router.  Click on the wifi icon of your PC and it should show you the name of the network you are attached to.
