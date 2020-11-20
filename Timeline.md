@@ -1,4 +1,4 @@
-# PiRock Timeline
+# PyRock Timeline
 ## Events
 
 11/14/2020
