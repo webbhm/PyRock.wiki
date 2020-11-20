@@ -3,9 +3,10 @@ These instructions assume you have already built the hardware (at least the elec
 
 These instructions assume you are working on a Windows PC and will use [WebREPL](http://micropython.org/webrepl/) to interact with your board.
 1. Download the data from [here](https://github.com/webbhm/PyRock)
-2. Unzip the file to a convenient location.  You will have two sub-directories.
-/flash
-/sd
+2. Unzip the file to a convenient location.  Under the 'micropython' directory you will have two sub-directories containing the code.
+> /flash
+
+> /sd
 ## Load files to the Pyboard
 1. Plug the pyboard into your computer with a USB cable.  You should see the pyboard mounted as a memory device.
 2. Copy the files in the /flash directory to the pyboard.  You will be overwriting/replacing the boot.py and main.py files, as well as adding some new ones.
