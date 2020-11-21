@@ -1,6 +1,10 @@
 # PyRock Timeline
 ## Events
 
+11/21/2020
+* FTP file transfer software is complete.  Data can be transferred from the PyRock to a PC via FileZilla without the need to disassemble the PyRock.
+* All significant code functionality has been completed and tested.
+
 11/16/2020
 * Battery died with over 400,000 samples - over 3 years of sampling.  Obviously we will never run this long without maintenance, but it is nice to know that 3 AA batteries will go this long.
 * Something low level went wrong with the SD card functions and the pyboard will no longer mount the SD.  Waiting for an order of new boards.
