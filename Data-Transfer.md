@@ -15,16 +15,16 @@ The following are assumed:
 * The PyRock stores data at /sd/data/Data.csv
 * The PyRock is configured to connect to PyRock_Hotspot.
 
-## Download and install [Filezilla](https://filezilla-project.org/).  This is a FTP application for moving files.
+## Download and install [Filezilla](https://filezilla-project.org/) to the laptop.  This is a FTP application for moving files from one computer to another over a network.
 * From the file menu, open the Site Manager and create a new site named 'PyRock'
 * In the "General" tab on the right, set the following:
-** Protocol = FTP
-** Host copy the IP address in the Hotspot Settings list (or leave blank till you have it)
-** Encryption = "Only use plain FTP"
-** Login Type = Anonymous
+    * Protocol = FTP
+    * Host copy the IP address in the Hotspot Settings list (or leave blank till you have it)
+    * Encryption = "Only use plain FTP"
+    * Login Type = Anonymous
 * In the Transfer Settings Tab, set the following:
-** Transfer Mode = Passive
-** Check "Limit number of simultaneous connections" and set the number to 1
+    * Transfer Mode = Passive
+    * Check "Limit number of simultaneous connections" and set the number to 1
 * Save the settings
 
 ## Data directory
