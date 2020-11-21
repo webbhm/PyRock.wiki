@@ -44,10 +44,12 @@ If you do not care which minutes of the hour a sample is collected
 > import main
 * Then press the 'Enter' key.
 2. At a REPL prompt (>>>), type:
-> init_now
+> main.init_now
 * Then press the 'Enter' key.
 3. If you want to specify a start time, make sure you START_MIN variable is set to the next desired sampling time.
-4. At the REPL prompt (>>>), type 'init_later' (without the quotes) and press the 'Enter' key.  The system will wait till the START_TIME arrives before setting the timer.  You should then see the blue LED turn on.  You PyRock is now ready to configure and deploy.  The battery connected to the RTC clock will preserver this time setting and alarm.  You will only need to change this if you disconnect the button battery, or want to make changes.
+4. At the REPL prompt (>>>), type:
+> main.init_later
+* Then press the 'Enter' key.  The system will wait till the START_TIME arrives before setting the timer.  You should then see the blue LED turn on.  You PyRock is now ready to configure and deploy.  The battery connected to the RTC clock will preserver this time setting and alarm.  You will only need to change this if you disconnect the button battery, or want to make changes.
 ## [Testing and Calibrating Sensors](https://github.com/webbhm/PyRock/wiki/Calibration)
 ## Begin Monitoring
 To start monitoring.
