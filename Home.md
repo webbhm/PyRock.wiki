@@ -3,8 +3,6 @@ This page is an index to the PyRock Wiki content
 
 Note the name change from PiRock to PyRock.  The architecture with the Raspberry Pi Zero did not work out, but we are keeping the Python code and switching over to a Micropython pyboard.
 
-Go to the [main page](https://github.com/webbhm/PyRock/wiki/PyRock---Main-Page) to get started.
-
 * [Main Page](https://github.com/webbhm/PyRock/wiki/PyRock---Main-Page)
 * [Timeline](https://github.com/webbhm/PyRock/wiki/Timeline)
 * [Prototype](https://github.com/webbhm/PyRock/wiki/Prototype)
