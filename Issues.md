@@ -12,4 +12,4 @@ On a previous project I had small sensors waterproofed in small Nalgen bottles. 
 Unknown
 
 ## Data standards
-I always will go to the [BPM activity pattern](https://github.com/futureag/blog/wiki/Data_Model).
+I always will go with a Business Process Model [BPM activity pattern](https://github.com/futureag/blog/wiki/Data_Model).
