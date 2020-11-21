@@ -27,23 +27,27 @@ These instructions assume you are working on a Windows PC and will use [WebREPL]
 * Set the sampling variables.  SAMPLE_MIN is the frequency of sampling, the default is every 20 minutes.  With fresh AA batteries, you should be able to run at this sampling rate for over three months.
 * You can control when the samples are taken more accurately by setting the START_TIME to the next time frequency for sampling.  ie. if you want every 20 minutes, and the current time is 10:36, set the START_MIN = 40 (ie. 10:40).
 2. Save the file
-## Connect to the network and access via WebREPL
-Do not insert the SD card at this time.
-1. Press the reset button on the pyboard.  You should see a blinking green light, which after a few moments will turn a solid blue.  This indicates that you are connect to the network.
-2. Look in the pyboard directory for a file named wifi.txt.  It should contain your wifi address.  You will need this for connecting to WebREPL
-3. Open WebREPL and copy your address into the address box.  Press the "Connect" button to connect.
-## Configure the Real Time Clock (RTC) and variables
+## Set the Real Time Clock (RTC)
 You need to set the RTC to the current time, and update some variables for proper data logging
+
+NOTE: Do not insert the SD card at this time.
+1. Press the reset button on the pyboard.  You should see a blinking green light, which after a few moments will turn a solid green.
+2. Open Putty and connect to the PyRock.  See instructions [here](https://github.com/webbhm/PyRock/wiki/Hints-and-Help) for working with Putty.
 
 There are two options for setting the timer.  It is assumed samples will be collected a repeating number of minutes (defaults to 20). Set the conf.py variables:
 > START_TIME = 00 # Defaults to the start of the hour
 
 > SAMPLE_MIN = 20 # Number of minutes between samplings 
 
-Set the If you do not care which minutes of the hour a sample is collected
-1. At a REPL prompt (>>>), type 'init_now' (without the quotes) and press the 'Enter' key.
-2. If you want to specify a start time, make sure you START_MIN variable is set to the next desired sampling time.
-3. At the REPL prompt (>>>), type 'init_later' (without the quotes) and press the 'Enter' key.  The system will wait till the START_TIME arrives before setting the timer.  You should then see the blue LED turn on.  You PyRock is now ready to configure and deploy.  The battery connected to the RTC clock will preserver this time setting and alarm.  You will only need to change this if you disconnect the button battery, or want to make changes.
+If you do not care which minutes of the hour a sample is collected
+1. At a REPL prompt (>>>), type:
+> import main
+* Then press the 'Enter' key.
+2. At a REPL prompt (>>>), type:
+> init_now
+* Then press the 'Enter' key.
+3. If you want to specify a start time, make sure you START_MIN variable is set to the next desired sampling time.
+4. At the REPL prompt (>>>), type 'init_later' (without the quotes) and press the 'Enter' key.  The system will wait till the START_TIME arrives before setting the timer.  You should then see the blue LED turn on.  You PyRock is now ready to configure and deploy.  The battery connected to the RTC clock will preserver this time setting and alarm.  You will only need to change this if you disconnect the button battery, or want to make changes.
 ## [Testing and Calibrating Sensors](https://github.com/webbhm/PyRock/wiki/Calibration)
 ## Begin Monitoring
 To start monitoring.
@@ -51,4 +55,9 @@ To start monitoring.
 2. Insert the SD card into the SD card slot under the USB connection (contacts facing up toward the USB connector).
 3. Plug in the main battery power.
 * The PyRock will start recording.
-* To make sure that things are working correctly, unplug the power, remove the SD card, and look at data file in the /data directory.  To save power, there is only a single Green LED flash when the pyboard starts and a sample is recorded.
+* To make sure that things are working correctly, wait several hours then:
+    * Unplug the power
+    * Remove the SD card, put it in a card reader and plug it into the PC USB port
+    * Look at Data.csv data file in the /data directory.  It should contain some records with an accurate timestamp (GMT time).
+
+To save power, there is only a single Green LED flash when the pyboard starts and a sample is recorded.
