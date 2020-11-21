@@ -17,7 +17,7 @@ The pyboard was mounted to an [adapter](https://store.micropython.org/product/WB
 ## Power Supply
 The real time clock (RTC) can be powered separately from the main board, so that the board can be put into deep sleep or disconnected without loosing current time or alarm information.  A CR2032 battery was attached to the VBAT and GND pins to provide RTC power. This should power the clock for several years.
 
-Main power is via a 3 AAA battery pack.  Current testing is with 1900mAh LiPo batteries.  For field deployment, regular alkaline batteries may have better amperage/life.  The battery pack supplies 3.8V via the VIN and GND pins.  The VIN can support voltages from 3.3 to 4.8V.
+Main power is via a 3 AA battery pack.  Current testing is with 1900mAh LiPo batteries.  For field deployment, regular alkaline batteries may have better amperage/life.  The battery pack supplies 3.8V via the VIN and GND pins.  The VIN can support voltages from 3.3 to 4.8V.
 ### Power Testing
 The goal is to achieve at least three months of sampling without maintenance (at least needing to open the housing).  Other experimenting indicates that the 'sleep' mode is negligible - consuming 6μah, or about 53mAh per year.  The issue is to test the power load when the sensors are on and data is logged.  The easiest way is to 'accelerate' the sampling cycle and then projecting the sampling rate over a longer period of time.
 
