@@ -13,6 +13,7 @@ Note the name change from PiRock to PyRock.  The architecture with the Raspberry
 * [Data Model](https://github.com/webbhm/PyRock/wiki/Data-Modeling)
 * [Software](https://github.com/webbhm/PyRock/wiki/Software)
 * [Code](https://github.com/webbhm/PyRock)
+* [Hints and Help](https://github.com/webbhm/PyRock/wiki/Hints-and-Help)
 * [Issues](https://github.com/webbhm/PyRock/wiki/Issues)
 * [References](https://github.com/webbhm/PyRock/wiki/References)
 
