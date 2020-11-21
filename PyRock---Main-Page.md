@@ -18,4 +18,4 @@ The other factor is the cost and complexity of the Smart Rock build.  Custom PCB
 
 The rest of the build, housing and sensors is basically the same.
 
-The index of PyRock pages is [here](https://github.com/webbhm/PyRock/wiki/Home).
+The index of PyRock pages is [here](https://github.com/webbhm/PyRock/wiki).
