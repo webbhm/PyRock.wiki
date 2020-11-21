@@ -1,6 +1,9 @@
 # PyRock Timeline
 ## Events
 
+11/16/2020
+* Battery died with over 400,000 samples - over 3 years of sampling.  Obviously we will never run this long without maintenance, but it is nice to know that 3 AA batteries will go this long.
+* Something low level went wrong with the SD card functions and the pyboard will no longer mount the SD.  Waiting for an order of new boards.
 11/14/2020
 * **Power testing goals have been way exceeded**.  We have passed 80,000 samples, pulling the batteries down by only 0.25V (and we are still running!).  This is beyond our 4 month goal of 10,000 samples.  At this rate we could deploy for over a year.  Sensor fouling and maintenance will be the limiting factor.
 
