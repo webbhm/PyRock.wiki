@@ -17,5 +17,9 @@ Note the name change from PiRock to PyRock.  The architecture with the Raspberry
 * [Issues](https://github.com/webbhm/PyRock/wiki/Issues)
 * [References](https://github.com/webbhm/PyRock/wiki/References)
 
+# Image of PyRock breadboard version.
+At the top is the pyboard, connected to a BME280 and an analog moisture sensors.  These are not the final sensors, but some available sensors 'standing in' for what will be used in the final build.
+The button battery is for the RTC backup.  The 3 AA batteries run the pyboard.
+
 ![Prototype](https://github.com/webbhm/PyRock/blob/master/Images/IMG_20201112_142452641.jpg)
 
