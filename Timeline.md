@@ -1,12 +1,16 @@
 # PyRock Timeline
 ## Events
 
+12/18/2020
+* New pyboards
+* 20 minute sampling cycle has run for an emulated 6 months - 7,500 recording events, 64,000 records. 
+ 
 11/21/2020
 * FTP file transfer software is complete.  Data can be transferred from the PyRock to a PC via FileZilla without the need to disassemble the PyRock.
 * All significant code functionality has been completed and tested.
 
 11/16/2020
-* Battery died with over 400,000 samples - over 3 years of sampling.  Obviously we will never run this long without maintenance, but it is nice to know that 3 AA batteries will go this long.
+* One second sampling cycle test.  Battery died with over 400,000 samples - over 3 years of simulated sampling.  Obviously we will never run this long without maintenance, but it is nice to know that 3 AA batteries will go this long.
 * Something low level went wrong with the SD card functions and the pyboard will no longer mount the SD.  Waiting for an order of new boards.
 
 11/14/2020
