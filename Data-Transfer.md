@@ -2,9 +2,9 @@
 These are the procedures for getting data from the PyRock to another computer (laptop) without disassembling the PyRock and removing the SD card.
 
 The process involves:
-1. Starting up a mobile wifi hotspot on the PC
+1. Starting up a mobile wifi hotspot on the PC (or cell phone)
 2. Waking the PyRock via a magnetic reed switch.
-3. Transferring the file via FileZilla
+3. Transferring the file via FileZilla (or phone software)
 
 There may be better (more automated) ways of doing this, but this works.
 
@@ -13,7 +13,7 @@ The following are assumed:
 * There is a C:/PyRock directory to receive the data file
 * You can create a Wifi hotspot
 * The PyRock stores data at /sd/data/Data.csv
-* The PyRock is configured to connect to PyRock_Hotspot.
+* The PyRock is configured to connect to PyRockHotspot.
 
 ## Download and install [Filezilla](https://filezilla-project.org/) to the laptop.  This is a FTP application for moving files from one computer to another over a network.
 * From the file menu, open the Site Manager and create a new site named 'PyRock'
