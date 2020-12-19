@@ -14,7 +14,8 @@ The pyboard has two other advantages over the Raspberry Pi:
 [DF Frost](https://www.dfrobot.com/product-1394.html) - modified from a dishwasher sensor
 ### Electrical Conductivity
 [Probe](https://www.dfrobot.com/product-1662.html)
-## Raspberry Pi - why it is no longer an option
+
+## Raspberry Pi - No longer an option, but documented here for historical information.
 ## Raspberry Pi
 Raspberry Pi Zero W, the smallest Raspberry with Wifi built in.  While slower than others, it has minimal energy usage.
 ## Witty Pi
@@ -24,5 +25,5 @@ Normal schedule management depends on scheduling on/off cycles, not by specifyin
 
 A 2 cell LiPo battery is used.  Being over normal voltage, it is fed in through the HX2.54 plug where the Witty Pi has a voltage regulator.
 
-### Cause for not using.
+### Reason for not using.
 The Raspberry Pi configuration was working flawlessly and the battery seemed to be doing well.  From the time the OS had booted up till the shutdown command was issues was about 5 seconds of processing.  The battery (1000mAh, 2 cell) was not fully charged at the start, but seemed to be doing well.  However after three days the voltage took a sudden drop.  The low voltage cut-off had not been set, so the battery drained below its re-charging voltage and was ruined.  Projecting the battery voltage drop, even if fully charged, and doubling the capacity (the Smart Rock uses a 1500mAh battery) it would not last more than a week or two.  This short battery life is the sole reason for giving up on the Raspberry Pi.
