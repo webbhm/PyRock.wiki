@@ -1,9 +1,9 @@
 # PyRock Timeline
 ## Events
 
-12/18/2020
+12/22/2020
 * New pyboards
-* 20 minute sampling cycle has run for an emulated 6 months - 7,500 recording events, 64,000 records. 
+* 20 minute sampling cycle has run for an emulated 8 months - ~18,00 recording events, ~92,000 records.  Voltage is still at 3.77V 
  
 11/21/2020
 * FTP file transfer software is complete.  Data can be transferred from the PyRock to a PC via FileZilla without the need to disassemble the PyRock.
