@@ -1,0 +1,2 @@
+# Power Management
+The Pico has a clock, but not an independent clock that can be powered separately from the main chip.  However, it was easy to add an I2C RTC board with its own power supply.  The SQW pin outputs a 0.5V signal when the alarm goes off.  This is not enough to start up the Pico, but by boosting this through a MOFSET
