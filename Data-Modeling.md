@@ -1,19 +1,45 @@
-My thoughts on data modeling are [here](https://github.com/futureag/blog/wiki/Data_Model).
-The PyRock data is just 'Environmental Observation' data.
-## Data structure
-My current candidate fields are:
-* Record type: "Environmental Observation"
-* Device identifier: MAC address of the Raspberry Pi
-* Location: GPS latitude and longitude - these will be cached in a file (no GPS sensor on the PyRock).  MAC and location give a unique identifier for a project.
-* Timestamp: GMT in ISO format
-* Subject: "Water" - this is all we are tracking at the moment
-* Attribute: Turbidity, Temperature, Pressure, Conductivity
-* Attribute Value
-* Attribute Units: NTU, C, mbar, ppm
-* Status: Success, Failure or Test
-* Status Qualifier: likely not used for this project
-* Status Qualifier Reason: likely not used for this project
-* Comments: may be used for error messages or possible later additions
+My thoughts on data modeling are [here](`https://github.com/futureag/blog/wiki/Data_Model`).
+The PyRock data is just 'Environmental Observation' data.  There are no other activities (workflows).
+## Data Storage Structure
+Data is being stored in the Pico memory, as such space is the critical issue (not clarity).  There will be a separate meta-data file with the information needed to expand these records.
 
-## Data Format
-For now I am going with a simple CSV file
+The record consists of the following fields:
+* timestamp
+* temperature
+* pressure
+* humidity
+* EC
+* NTU
+
+
+### Timestamp
+This is a compressed format like: 20210432103320
+* 0-3: Year
+* 4-5: Month
+* 6-7: Day
+* 8-9: Hour
+* 10-11: Minute
+* 12-13: Second
+Time is taken from the real time clock, and the accuracy is dependent on how it was set.  It should be GMT time and not local time for consistency across all locations.
+
+### Temperature
+Units are Centigrade
+This is a two place decimal, though I suspect it is only accurate to one decimal.
+### Pressure
+Units are mbar
+This is a two place decimal, though I suspect it is only accurate to one decimal.
+### EC - Electrical Conductivity
+Units are µs (micro semines)
+This is a two place decimal, though I suspect it is only accurate to one decimal.
+### Turbidity
+Units are JTU
+This is a two place decimal, though I suspect it is only accurate to one decimal.
+
+### Data Format
+Storage is as a simple CSV text file
+
+## Data Transfer Structure
+
+## Data Reporting Structure
+Data reporting is likely unique for each project, depending on what questions are being asked and the underlying storage system.  As such, the following is a suggestion of what I intend to use.
+
