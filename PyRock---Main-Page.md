@@ -11,7 +11,7 @@ I am forking the Smart Rock for several reasons:
 * The Smart Rock is a branch of the OPEnSLab Loom project where the code base is designed for a range of uses, not just the Smart Rock.  As such I find the code to be a "Swiss Army Knife", where I would prefer a single good chef's knife.
 
 I am working on three 'forks' of the PyRock:
-* Raspberry Pi Pico version
+* Raspberry Pi [Pico version](https://github.com/webbhm/PyRock/wiki/PyRock_Pico)
 * Adafruit Feather RP2080 (Pico chip on Adafruit Feather format)
 * Adafruit Feather MO Express
 
