@@ -10,10 +10,18 @@ I am forking the Smart Rock for several reasons:
 * I work in Python, not Arduino.  I find it easier to work directly on code rather than a build/compile/deploy cycle, and the Python makes it easier to call and run particular functions for debugging, testing and verification.
 * The Smart Rock is a branch of the OPEnSLab Loom project where the code base is designed for a range of uses, not just the Smart Rock.  As such I find the code to be a "Swiss Army Knife", where I would prefer a single good chef's knife.
 
-I have worked on three 'forks' of the PyRock:
+I have worked on four 'forks' of the PyRock:
+* [pyboard](https://store.micropython.org/product/PYBD-SF2-W4F2)
 * Raspberry Pi [Pico version](https://github.com/webbhm/PyRock/wiki/PyRock_Pico)
 * Adafruit Feather RP2080 (Pico chip on Adafruit Feather format)
 * Adafruit Feather MO Express
+
+##Pyboard
+This is a great little board with all the needed functionality (RTC alarm, SD card).  The downsides were:
+# MicroPython (limited support)
+# Cost (~$40) 
+# Pinning.  It has a strange pin setup that is awkward to solder, and has an unusual plug connector (additional cost) to convert to standard header pins.
+It is definitely something to consider as a back-up option.
 
 ##Pico
 The Pico is a nice Raspberry Pi board with great support.  It is my current system, though not without some issues.  The onboard clock has an alarm which will put the system to sleep, and wake it up at a future time.  This is not a RTC (Real Time Clock) and does not have a battery for persistence and back-up.
