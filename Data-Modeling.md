@@ -1,4 +1,4 @@
-My thoughts on data modeling are [here](`https://github.com/futureag/blog/wiki/Data_Model`).
+My thoughts on data modeling are [here](https://github.com/futureag/blog/wiki/Data_Model).
 The PyRock data is just 'Environmental Observation' data.  There are no other activities (workflows).
 ## Data Storage Structure
 Data is being stored in the Pico memory, as such space is the critical issue (not clarity).  There will be a separate meta-data file with the information needed to expand these records.
