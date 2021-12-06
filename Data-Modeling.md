@@ -29,11 +29,11 @@ This is a two place decimal, though I suspect it is only accurate to one decimal
 Units are mbar
 This is a two place decimal, though I suspect it is only accurate to one decimal.
 ### EC - Electrical Conductivity
-Units are µs (micro semines)
-This is a two place decimal, though I suspect it is only accurate to one decimal.
+Units are volts.
+EC and Turbidity are analog voltage sensors.  I am suspect of their drift over time due to fouling, so intend to capture the raw voltage reading and adjust the voltage to EC readings as a post-processing step.  Calibration readings will be made before and after stream deployment so see if there are any differences due to fouling.
 ### Turbidity
-Units are JTU
-This is a two place decimal, though I suspect it is only accurate to one decimal.
+Units are volts
+Turbidity will follow the same pattern as EC.
 
 ### Data Format
 Storage is as a simple CSV text file
