@@ -10,29 +10,29 @@ I am forking the Smart Rock for several reasons:
 * I work in Python, not Arduino.  I find it easier to work directly on code rather than a build/compile/deploy cycle, and the Python makes it easier to call and run particular functions for debugging, testing and verification.
 * The Smart Rock is a branch of the OPEnSLab Loom project where the code base is designed for a range of uses, not just the Smart Rock.  As such I find the code to be a "Swiss Army Knife", where I would prefer a single good chef's knife.
 
-I am working on three 'forks' of the PyRock:
+I have worked on three 'forks' of the PyRock:
 * Raspberry Pi [Pico version](https://github.com/webbhm/PyRock/wiki/PyRock_Pico)
 * Adafruit Feather RP2080 (Pico chip on Adafruit Feather format)
 * Adafruit Feather MO Express
 
-The Pico is my ultimate target, but I have had trouble getting parts (MOSFETs) to control the power for creating a 'sleep' mode between samplings.  This will also require a custom board for the RTC (real time clock) and circuitry.  For expediency, this is on hold at the moment, though the code is complete and is the basis for the other hardware versions.
+##Pico
+The Pico is a nice Raspberry Pi board with great support.  It is my current system, though not without some issues.  The onboard clock has an alarm which will put the system to sleep, and wake it up at a future time.  This is not a RTC (Real Time Clock) and does not have a battery for persistence and back-up.
+I have had two related issues with the Pico:
+* The Pico, when not USB powered, only has 3V for accessories.  While there are 3V SD Card readers, they are sensitive to voltage.  They work nicely when connected to the 3V3 pin, but fail when attempting to use them via a MOSFET or powering via a GPIO.  Without power switching, the SD card will quickly drain a battery.
+* Without an SD card, data must be stored in the flash memory.  Flash is more limited in size than an SD card, but works if the data has a sparse format.  I have had problems with memory corruption of the flash, either due to low voltage, or trying to write when memory is full.  This, at times, has resulted in the flash memory being corrupted and all data being lost.  I am currently testing voltage and memory at start-up, and stopping the PyRock if it is below set thresholds.
+The Pico takes an input voltage between 1.8 and 5.5 volts. Initial testing has been with 3 AA NiMh batteries in parallel (max 3.9 volts), but the final design will likely be 4 AA batteries (5.2 volts, 9,600 mah).  If this doesn't have long enough life (6 months), it will be easy to add another pack in parallel to double the amperage.
+After initial development with memory issues, I dropped the Pico and tried Adafruit Feathers, but have since returned to the Pico for my final development.
 
-The Adafruit Feather MO Proto (what Smart Rock is using) technically runs Python, but can only hold about 250 lines of code in memory - thus not a workable option.
-
+## Adafruit Feather MO Express
 I have prototyped on the Adafruit Feather MO Express (designed for Python), but it does not have the 'alarm' library needed for sleep (which is a necessary feature for power management). There are also some memory constraints that are a nuisance to work around (need to convert Python py files to mpy format).
+I have looked into simply replacing the SmartRock Arduino code with Python (which the board now supports), but this would take a good bit of work to figure out the pin assignments and custom hardware logic.
 
-I am looking into the Adafruit Feather RP2080 which has the Raspberry Pi Pico chip, but the form factor of the Adafruit Feather boards.  This has the advantage of the power of Pico, and at the same time being a plug-in replacement for the Smart Rock, working with the Hypnos board (RTC).
-
-Where the Smart Rock is built around an Arduino core, the PyRock is built around the Raspberry [Pi Pico](https://www.raspberrypi.org/products/raspberry-pi-pico/).  Other than a 'brain' transplant, the housing and sensors are basically the same.
+## Adafruit Feather RP2080
+This is the Raspberry Pi Pico chip in an Adafruit Feather form factor. Adding a Feather Logger makes a nice package, adding SD card support and a RTC.  Unfortunately there were several major problems.  The Feather only runs with LiPo battery support, and there are few LiPos with the amperage to last the needed time.  It is also awkward to rewire the peripherals so they shut down and don't drain the battery between data loggings.
+I considered swapping the RP2080 with the SmartRock Feather, but the RP2080 draws more power, hence will not last as long.
 
 ## Reason for Change
-The Pico is similar to the Arduino.  There is no OS so the code runs 'on the metal'.  The board also has a set of GPIO (General Purpose Input/Output) pins which can be connected to sensors, actuators and other devices.  The big difference is that the Pico can run micropython (CircuitPython) interactively on the board, avoiding the write/compile/deploy cycle.  Also, with CircuitPython there is a file system on the board do files can be uploaded and downloaded via a USB connection (hence easy data export!)
-
-An RTC (real time clock) can be powered by an independent battery. So once set, it does not turn off when the Pico is powered down.  this preserves the datetime, and serves as an 'alarm' to wake up and start the Pico.
-### Hardware differences
-The Pico has fewer parts (no SD card holder) and a lower price ($4).  Now that Arduino can be ported to the Pico, the differences are becoming minimal.
-### Software differences
-The Pico runs Python, with which I am already familiar, and it is a standard language, unlike Arduino's custom language.  There is an interpreter built into the board, so software can be developed directly on the board.  There is no need for development on a PC, with compile/export steps.  This also allows running of code snippets from the command line which simplifies testing and debugging.  High level code remains the same, though some changes need to be made at the hardware level.
+Being an DIY person, I like systems that I can understand and fix.  To be generic, the SmartRock has a rather complex software architecture, and is written in Arduino, which is not one of my preferred languages (ie Python).  I also found the Pico chip to be much cheaper ($4 -vs- $20).
 
 Deployment is as simple as copying a directory of python files to the board via a USB cable.  Plug in the power, press a button and the PyRock will start working.
 
