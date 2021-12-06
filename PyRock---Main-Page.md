@@ -21,6 +21,7 @@ This is a great little board with all the needed functionality (RTC alarm, SD ca
 * MicroPython (limited support)
 * Cost (~$40) 
 * Pinning.  It has a strange pin setup that is awkward to solder, and has an unusual plug connector (additional cost) to convert to standard header pins.
+
 It is definitely something to consider as a back-up option.
 
 ##Pico
