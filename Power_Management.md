@@ -1,2 +1,4 @@
 # Power Management
-The Pico has a clock, but not an independent clock that can be powered separately from the main chip.  However, it was easy to add an I2C RTC board with its own power supply.  The SQW pin outputs a 0.5V signal when the alarm goes off.  This is not enough to start up the Pico, but by boosting this through a MOFSET
+Current versions of Circuit Python enable the alarm on the Pico chip.  The Pico clock is not a Real Time Clock (persists current date/time) and will reset every time it is powered up.  Thus the alarm is 'monotonic' or relative time.  This works fine for maintaining the alarm.
+If peripherals (sensors) are directly powered from the 3V3 pin, they will be 'always on'.  To avoid this, peripherals are powered via a GPIO pin that is only turned on when the peripherals are needed.  This avoids the need for a separate MOFSET for power switching. 
+A RTC has been added to the system to provide persistent time.  It is only referenced to get the logging timestamp.  This clock alarm is not used for power management.
